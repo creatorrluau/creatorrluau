@@ -11,7 +11,7 @@
 
 - 👨‍💻 All of my projects are available at [https://creatorrluau.com/](https://creatorrluau.com/)
 
-- 📝 I regularly write articles on [https://creatorrluau.com/](https://creatorrluau.com/)
+- 📝 I regularly write articles on [https://creatorrluau.com/](https://discord.gg/casualtystu/)
 
 - 💬 Ask me about **Anything!**
 
@@ -19,7 +19,7 @@
 
 - ⚡ Fun fact **I am cool!**
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me: [Casualty Studios](https://creatorrluau.com/)</h3>
 <p align="left">
 </p>
 
